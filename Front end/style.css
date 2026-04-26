@@ -1,0 +1,16 @@
+
+        body { background-color: #f1f5f9; font-family: 'Segoe UI', system-ui, sans-serif; }
+        /* أنماط مخصصة لمنطقة الرفع */
+        .upload-zone {
+            border: 2px dashed #94a3b8;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .upload-zone:hover, .upload-zone.dragover {
+            border-color: #3b82f6;
+            background-color: #eff6ff;
+        }
+        /* لإظهار الأقسام المخفية */
+        .d-none { display: none !important; }
+  
